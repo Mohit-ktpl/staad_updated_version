@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+/* 
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities"; */
+@import "tailwindcss";
+
+html,
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  overflow: hidden;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fadeInScale {
+  animation: fadeInScale 0.18s ease-out forwards;
+}
+
+/* Entrance animation */
+.toolbar-animate {
+  opacity: 0;
+  transform: translateY(-15px);
+  animation: fadeDown 0.4s ease-out forwards;
+}
+
+@keyframes fadeDown {
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+/* Hover + active states */
+.toolbar-btn:hover {
+  transform: scale(1.1);
+}
+
+.toolbar-btn:active {
+  transform: scale(0.85);
+  transition: transform 0.1s ease;
+}
+
+/* Toggle rotation */
+.rotate-toggle {
+  transition: transform 0.25s ease;
+}
+
+.rotate-toggle.rotating {
+  transform: rotateY(180deg) scale(0.9);
+}
